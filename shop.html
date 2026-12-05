@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ミュージアムショップ | 青澄美術館 AOZUMI MUSEUM OF ART</title>
+  <meta name="description" content="青澄美術館のミュージアムショップ。展覧会にちなんだ図録やポストカード、オリジナル雑貨、カフェ監修の食品まで、美術館での時間を持ち帰る品々をご紹介します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="siteHeader">
+    <a class="logo" href="index.html" aria-label="青澄美術館 トップへ">
+      <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor"
+        stroke-width="1.6">
+        <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21" />
+        <path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20" />
+        <path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18" />
+        <path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19" />
+      </svg>
+      <span class="logo__text">
+        <span class="logo__ja">青澄美術館</span>
+        <span class="logo__en">AOZUMI MUSEUM OF ART</span>
+      </span>
+    </a>
+
+   <nav class="gnav" aria-label="グローバルナビゲーション">
+      <ul>
+        <li><a href="exhibitions.html">展覧会</a></li>
+        <li><a href="collection.html">コレクション</a></li>
+        <li><a href="about.html">美術館について</a></li>
+        <li><a href="visit.html">ご利用案内</a></li>
+        <li><a href="programs.html">教育・体験プログラム</a></li>
+        <li><a href="shop.html">ミュージアムショップ</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <a class="btn-contact" href="contact.html">
+        <svg viewBox="0 0 20 16" width="14" height="12" aria-hidden="true" fill="none" stroke="currentColor"
+          stroke-width="1.4">
+          <rect x="1" y="1" width="18" height="14" />
+          <path d="m1 2 9 7 9-7" />
+        </svg>
+        お問い合わせ
+      </a>
+      <button class="icon-btn" type="button" aria-label="検索">
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"
+          aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="6" />
+          <path d="m13 13 5 5" />
+        </svg>
+      </button>
+      <button class="hamburger" id="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false"
+        aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Drawer (mobile menu) -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <nav aria-label="モバイルメニュー">
+      <ul>
+        <li><a href="exhibitions.html"><small>EXHIBITIONS</small>展覧会</a></li>
+        <li><a href="collection.html"><small>COLLECTION</small>コレクション</a></li>
+        <li><a href="about.html"><small>ABOUT</small>美術館について</a></li>
+        <li><a href="visit.html"><small>VISIT</small>ご利用案内</a></li>
+        <li><a href="programs.html"><small>PROGRAMS</small>教育・体験プログラム</a></li>
+        <li><a href="shop.html"><small>SHOP</small>ミュージアムショップ</a></li>
+        <li><a href="contact.html"><small>CONTACT</small>お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main class="subpage" id="top">
+
+    <!-- ============ Page Hero ============ -->
+    <section class="page-hero">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <ol>
+            <li><a href="index.html">TOP</a></li>
+            <li aria-current="page">MUSEUM SHOP</li>
+          </ol>
+        </nav>
+        <h1 class="page-hero__title" data-split>MUSEUM SHOP</h1>
+        <p class="page-hero__sub">ミュージアムショップ</p>
+        <p class="page-hero__lead">美術館での時間を、持ち帰る。<br>展覧会にちなんだ書籍やステーショナリー、オリジナル雑貨を取りそろえています。</p>
+      </div>
+    </section>
+
+    <!-- ============ Concept ============ -->
+    <section class="prog-intro">
+      <div class="prog-intro__inner reveal">
+        <div class="prog-intro__media parallax-frame">
+          <img src="images/visit.jpg" alt="ミュージアムショップの店内" data-parallax="0.08">
+        </div>
+        <div class="prog-intro__body">
+          <p class="eyebrow">CONCEPT</p>
+          <h2 class="h-serif" data-split>作品との出会いを、暮らしの中へ</h2>
+          <p>青澄美術館のミュージアムショップは、展示室で出会った作品の余韻を日常へつなぐ場所です。コレクションや開催中の展覧会にちなんだ図録・ポストカードのほか、美術館オリジナルの雑貨や、カフェ監修の食品をご用意しています。</p>
+          <p>大切な方への贈り物にも、ご自身へのささやかな記念にも。展覧会の入場券をお持ちでない方も、お気軽にお立ち寄りください。</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ Product List & Filter ============ -->
+    <section class="shop-list-sec" aria-labelledby="shopListTitle">
+      <div class="shop-list-sec__inner">
+        <div class="shop-list-sec__head reveal">
+          <p class="eyebrow">PICK UP ITEMS</p>
+          <h2 id="shopListTitle" class="h-serif">おすすめの商品</h2>
+        </div>
+
+        <!-- Category Filter -->
+        <div class="news-filter" role="tablist" aria-label="商品カテゴリ絞り込み">
+          <button class="news-filter__btn is-active" type="button" role="tab" aria-selected="true"
+            data-shop-filter="all">すべて</button>
+          <button class="news-filter__btn" type="button" role="tab" aria-selected="false"
+            data-shop-filter="books">図録・書籍</button>
+          <button class="news-filter__btn" type="button" role="tab" aria-selected="false"
+            data-shop-filter="stationery">ステーショナリー</button>
+          <button class="news-filter__btn" type="button" role="tab" aria-selected="false"
+            data-shop-filter="goods">オリジナル雑貨</button>
+          <button class="news-filter__btn" type="button" role="tab" aria-selected="false"
+            data-shop-filter="food">カフェ・食品</button>
+        </div>
+
+        <ul class="shop-grid" id="shopGrid">
+
+          <!-- Item 1 -->
+          <li class="shop-card reveal" data-cat="books">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="EXHIBITION CATALOGUE"
+              data-title="特別展「光を描く、色彩の記憶」公式図録" data-meta="価格：3,300円（税込）／図録・書籍／展覧会関連商品"
+              data-desc="開催中の特別展に出品される名品を、全点カラーで収録した公式図録です。学芸員による解説論文に加え、光の表現技法をたどる年表も掲載しています。会期終了後も店頭で販売予定です。">
+              <span class="shop-card__thumb">
+                <img src="images/exhibition-main.jpg" alt="特別展公式図録のイメージ">
+                <span class="shop-card__badge">展覧会関連</span>
+              </span>
+              <span class="shop-card__cat">BOOKS</span>
+              <span class="shop-card__title">特別展「光を描く、色彩の記憶」公式図録</span>
+              <span class="shop-card__price">3,300円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 2 -->
+          <li class="shop-card reveal" data-cat="books">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="BOOK"
+              data-title="青澄美術館 コレクション名品ガイド" data-meta="価格：1,980円（税込）／図録・書籍"
+              data-desc="当館のコレクションから、絵画・彫刻・現代美術の代表作を厳選して紹介するガイドブックです。作品の見どころを短い文章でまとめ、はじめての方にも手に取りやすい一冊です。">
+              <span class="shop-card__thumb">
+                <img src="images/about.jpg" alt="コレクションガイドブックのイメージ">
+              </span>
+              <span class="shop-card__cat">BOOKS</span>
+              <span class="shop-card__title">青澄美術館 コレクション名品ガイド</span>
+              <span class="shop-card__price">1,980円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 3 -->
+          <li class="shop-card reveal" data-cat="stationery">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="STATIONERY"
+              data-title="ポストカード3枚セット「川辺の風景」" data-meta="価格：550円（税込）／ステーショナリー"
+              data-desc="コレクションの風景画「川辺の風景」を、やわらかな光の色合いを活かして印刷したポストカードのセットです。同じ作品の部分図を含む3種入りで、手紙や額装にもお使いいただけます。">
+              <span class="shop-card__thumb">
+                <img src="images/collection-1.jpg" alt="川辺の風景のポストカード">
+              </span>
+              <span class="shop-card__cat">STATIONERY</span>
+              <span class="shop-card__title">ポストカード3枚セット「川辺の風景」</span>
+              <span class="shop-card__price">550円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 4 -->
+          <li class="shop-card reveal" data-cat="stationery">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="STATIONERY"
+              data-title="クリアファイル「青い花瓶の花束」" data-meta="価格：440円（税込）／ステーショナリー／A4サイズ"
+              data-desc="静物画「青い花瓶の花束」の厚みのある筆致と、花瓶の深い青を再現したA4サイズのクリアファイルです。書類の整理にも、お気に入りの一枚としても。">
+              <span class="shop-card__thumb">
+                <img src="images/collection-3.jpg" alt="青い花瓶の花束のクリアファイル">
+              </span>
+              <span class="shop-card__cat">STATIONERY</span>
+              <span class="shop-card__title">クリアファイル「青い花瓶の花束」</span>
+              <span class="shop-card__price">440円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 5 -->
+          <li class="shop-card reveal" data-cat="goods">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="ORIGINAL GOODS"
+              data-title="トートバッグ「構成 青と赤」" data-meta="価格：2,200円（税込）／オリジナル雑貨／コットン100%"
+              data-desc="抽象絵画「構成 青と赤」の面と色彩の構成を、大胆にあしらったトートバッグです。A4の書類や図録が入るサイズで、美術館めぐりのお供にもぴったりです。">
+              <span class="shop-card__thumb">
+                <img src="images/collection-4.jpg" alt="構成 青と赤のトートバッグ">
+              </span>
+              <span class="shop-card__cat">ORIGINAL GOODS</span>
+              <span class="shop-card__title">トートバッグ「構成 青と赤」</span>
+              <span class="shop-card__price">2,200円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 6 -->
+          <li class="shop-card reveal" data-cat="goods">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="ORIGINAL GOODS"
+              data-title="ミニチュアオブジェ「翼ある勝利」" data-meta="価格：3,850円（税込）／オリジナル雑貨／高さ約12cm"
+              data-desc="コレクションの彫刻「翼ある勝利」を、手のひらサイズに再現したミニチュアオブジェです。大理石の質感を思わせる白い仕上げで、デスクや棚のアクセントになります。">
+              <span class="shop-card__thumb">
+                <img src="images/collection-2.png" alt="翼ある勝利のミニチュアオブジェ">
+              </span>
+              <span class="shop-card__cat">ORIGINAL GOODS</span>
+              <span class="shop-card__title">ミニチュアオブジェ「翼ある勝利」</span>
+              <span class="shop-card__price">3,850円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 7 -->
+          <li class="shop-card reveal" data-cat="food">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="CAFE SELECTION"
+              data-title="青澄ブレンド ドリップバッグ（5袋入）" data-meta="価格：1,200円（税込）／カフェ・食品"
+              data-desc="館内カフェで提供している「青澄ブレンド」を、ご自宅で手軽に楽しめるドリップバッグにしました。すっきりとした後味で、展覧会の余韻にひたる時間にどうぞ。">
+              <span class="shop-card__thumb">
+                <img src="images/visit.jpg" alt="青澄ブレンドのドリップバッグ">
+              </span>
+              <span class="shop-card__cat">CAFE &amp; FOOD</span>
+              <span class="shop-card__title">青澄ブレンド ドリップバッグ（5袋入）</span>
+              <span class="shop-card__price">1,200円<small>（税込）</small></span>
+            </button>
+          </li>
+
+          <!-- Item 8 -->
+          <li class="shop-card reveal" data-cat="food">
+            <button type="button" class="shop-card__btn js-modal" data-eyebrow="CAFE SELECTION"
+              data-title="光のフィナンシェ（6個入）" data-meta="価格：1,500円（税込）／カフェ・食品／賞味期限：製造日より約30日"
+              data-desc="バターの香りと、やさしい甘さが特徴の焼き菓子です。個包装で、ちょっとした手土産やお配りものにも向いています。">
+              <span class="shop-card__thumb">
+                <img src="images/visit.jpg" alt="光のフィナンシェ">
+                <span class="shop-card__badge">手土産に</span>
+              </span>
+              <span class="shop-card__cat">CAFE &amp; FOOD</span>
+              <span class="shop-card__title">光のフィナンシェ（6個入）</span>
+              <span class="shop-card__price">1,500円<small>（税込）</small></span>
+            </button>
+          </li>
+
+        </ul>
+
+        <p class="shop-note">※商品の内容・価格・在庫状況は、予告なく変更になる場合があります。展覧会関連商品は、会期により取り扱いが変わります。</p>
+      </div>
+    </section>
+
+    <!-- ============ Shop Info ============ -->
+    <section class="vs-sec vs-sec--white" aria-labelledby="shopInfoTitle">
+      <div class="vs-sec__inner">
+        <div class="vs-sec__head reveal">
+          <p class="eyebrow">SHOP INFORMATION</p>
+          <h2 id="shopInfoTitle" class="h-serif">ショップのご案内</h2>
+        </div>
+        <dl class="arch-spec">
+          <div>
+            <dt>営業時間</dt>
+            <dd>10:00～17:00（美術館の開館時間に準じます）</dd>
+          </div>
+          <div>
+            <dt>休業日</dt>
+            <dd>毎週月曜日（祝日の場合は翌平日）、年末年始</dd>
+          </div>
+          <div>
+            <dt>場所</dt>
+            <dd>1階 エントランスホール横</dd>
+          </div>
+          <div>
+            <dt>お支払い方法</dt>
+            <dd>現金、各種クレジットカード、電子マネー</dd>
+          </div>
+          <div>
+            <dt>ご利用について</dt>
+            <dd>ショップのみのご利用は、入館券なしでもお入りいただけます。</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ============ Inquiry ============ -->
+    <section class="prog-school" aria-labelledby="shopContactTitle">
+      <div class="prog-school__inner reveal">
+        <div class="prog-school__head">
+          <p class="eyebrow">CONTACT</p>
+          <h2 id="shopContactTitle" class="h-serif">商品に関するお問い合わせ</h2>
+        </div>
+        <div class="prog-school__body">
+          <p>商品の在庫状況や取り置き、通信販売のご相談などは、お問い合わせフォームよりご連絡ください。内容を確認のうえ、担当者よりご連絡いたします。</p>
+          <a class="btn-solid" href="contact.html">お問い合わせフォームへ <i aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="news-archive__back">
+        <a class="btn-outline" href="index.html">トップページへ戻る <i aria-hidden="true"></i></a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor"
+          stroke-width="1.6">
+          <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21" />
+          <path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20" />
+          <path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18" />
+          <path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19" />
+        </svg>
+        <span class="logo__text"><span class="logo__ja">青澄美術館</span><span class="logo__en">AOZUMI MUSEUM OF
+            ART</span></span>
+      </div>
+      <p class="footer__tag">美と出会い、心が澄んでいく。</p>
+      <ul class="footer__nav">
+        <li><a href="about.html">美術館について</a></li>
+        <li><a href="exhibitions.html">展覧会</a></li>
+        <li><a href="collection.html">コレクション</a></li>
+        <li><a href="visit.html">ご利用案内</a></li>
+        <li><a href="programs.html">教育・体験プログラム</a></li>
+        <li><a href="shop.html">ミュージアムショップ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <ul class="footer__sns">
+        <li><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path
+                d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2Zm-1.2 18h1.9L7 3.9H5L17 20Z" />
+            </svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+              stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none" />
+            </svg></a></li>
+        <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+              <path
+                d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z" />
+            </svg></a></li>
+      </ul>
+    </div>
+    <div class="footer__bottom">
+      <small>© AOZUMI MUSEUM OF ART. All Rights Reserved.</small>
+      <a class="to-top" href="#top" aria-label="ページ上部へ戻る">︿</a>
+    </div>
+  </footer>
+
+  <!-- ============ Modal Window ============ -->
+  <div class="modal" id="modal" hidden>
+    <div class="modal__backdrop" data-modal-close></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal__close" type="button" aria-label="閉じる" data-modal-close>×</button>
+      <div class="modal__media"><img id="modalImg" src="" alt=""></div>
+      <div class="modal__body">
+        <p class="eyebrow" id="modalEyebrow"></p>
+        <h2 class="h-serif" id="modalTitle"></h2>
+        <p class="modal__meta" id="modalMeta"></p>
+        <p class="modal__desc" id="modalDesc"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

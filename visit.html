@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ご利用案内 | 青澄美術館 AOZUMI MUSEUM OF ART</title>
+  <meta name="description" content="青澄美術館の開館時間・休館日、観覧料金、アクセス、館内設備やご来館時のマナーをご案内します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ Header ============ -->
+<header class="site-header" id="siteHeader">
+  <a class="logo" href="index.html" aria-label="青澄美術館 トップへ">
+    <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21"/>
+      <path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20"/>
+      <path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18"/>
+      <path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19"/>
+    </svg>
+    <span class="logo__text">
+      <span class="logo__ja">青澄美術館</span>
+      <span class="logo__en">AOZUMI MUSEUM OF ART</span>
+    </span>
+  </a>
+
+  <nav class="gnav" aria-label="グローバルナビゲーション">
+      <ul>
+        <li><a href="exhibitions.html">展覧会</a></li>
+        <li><a href="collection.html">コレクション</a></li>
+        <li><a href="about.html">美術館について</a></li>
+        <li><a href="visit.html">ご利用案内</a></li>
+        <li><a href="programs.html">教育・体験プログラム</a></li>
+        <li><a href="shop.html">ミュージアムショップ</a></li>
+      </ul>
+    </nav>
+
+  <div class="header-tools">
+    <a class="btn-contact" href="contact.html">
+      <svg viewBox="0 0 20 16" width="14" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="1" width="18" height="14"/><path d="m1 2 9 7 9-7"/></svg>
+      お問い合わせ
+    </a>
+    <button class="icon-btn" type="button" aria-label="検索">
+      <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
+    </button>
+    <button class="hamburger" id="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Drawer (mobile menu) -->
+<div class="drawer" id="drawer" aria-hidden="true">
+   <nav aria-label="モバイルメニュー">
+      <ul>
+        <li><a href="exhibitions.html"><small>EXHIBITIONS</small>展覧会</a></li>
+        <li><a href="collection.html"><small>COLLECTION</small>コレクション</a></li>
+        <li><a href="about.html"><small>ABOUT</small>美術館について</a></li>
+        <li><a href="visit.html"><small>VISIT</small>ご利用案内</a></li>
+        <li><a href="programs.html"><small>PROGRAMS</small>教育・体験プログラム</a></li>
+        <li><a href="shop.html"><small>SHOP</small>ミュージアムショップ</a></li>
+        <li><a href="contact.html"><small>CONTACT</small>お問い合わせ</a></li>
+      </ul>
+    </nav>
+</div>
+
+<main class="subpage" id="top">
+
+  <!-- ============ Page Hero ============ -->
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="index.html">TOP</a></li>
+          <li aria-current="page">VISIT GUIDE</li>
+        </ol>
+      </nav>
+      <h1 class="page-hero__title" data-split>VISIT GUIDE</h1>
+      <p class="page-hero__sub">ご利用案内</p>
+      <p class="page-hero__lead">開館時間や休館日、観覧料金、交通アクセス、館内設備やご来館にあたってのお願いをご案内します。</p>
+      <div class="vs-jump">
+        <a class="btn-outline btn-outline--sm" href="#hours">開館時間・休館日</a>
+        <a class="btn-outline btn-outline--sm" href="#admission">観覧料金</a>
+        <a class="btn-outline btn-outline--sm" href="#access">アクセス・駐車場</a>
+        <a class="btn-outline btn-outline--sm" href="#facilities">館内設備・マナー</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Hours & Closed Days ============ -->
+  <section class="vs-sec vs-sec--white" id="hours" aria-labelledby="hoursTitle">
+    <div class="vs-sec__inner">
+      <div class="vs-sec__head reveal">
+        <p class="eyebrow">HOURS &amp; CLOSED DAYS</p>
+        <h2 id="hoursTitle" class="h-serif" data-split>開館時間・休館日</h2>
+      </div>
+
+      <div class="vs-hours-grid reveal">
+        <div class="vs-hours-card">
+          <p class="vs-hours-card__label">開館時間</p>
+          <p class="vs-hours-card__big">10:00 — 17:00</p>
+          <p class="vs-hours-card__sub">最終入館は 16:30 までとなります。</p>
+        </div>
+        <div class="vs-hours-card">
+          <p class="vs-hours-card__label">休館日</p>
+          <p class="vs-hours-card__big">毎週月曜日</p>
+          <p class="vs-hours-card__sub">月曜日が祝日の場合は翌平日休館／年末年始（12月29日〜1月3日）／展示替え期間</p>
+        </div>
+      </div>
+
+      <p class="vs-note reveal">※ 臨時開館や特別延長などの最新情報は <a href="news.html" class="ct-inline-link">お知らせ一覧</a> にてご確認ください。</p>
+    </div>
+  </section>
+
+  <!-- ============ Admission Fees ============ -->
+  <section class="vs-sec vs-sec--tint" id="admission" aria-labelledby="feeTitle">
+    <div class="vs-sec__inner">
+      <div class="vs-sec__head reveal">
+        <p class="eyebrow">ADMISSION</p>
+        <h2 id="feeTitle" class="h-serif" data-split>観覧料金</h2>
+        <p class="vs-sec__lead">特別展の会期中は、各展覧会ページまたは窓口にて料金をご確認ください。</p>
+      </div>
+
+      <div class="vs-table-wrap reveal">
+        <table class="vs-table">
+          <thead>
+            <tr>
+              <th scope="col">区分</th>
+              <th scope="col">コレクション展</th>
+              <th scope="col">団体（10名以上）</th>
+              <th scope="col">備考</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">一般</th>
+              <td>1,000円</td>
+              <td>800円</td>
+              <td>—</td>
+            </tr>
+            <tr>
+              <th scope="row">大学生・専門学校生</th>
+              <td>700円</td>
+              <td>550円</td>
+              <td>学生証をご提示ください</td>
+            </tr>
+            <tr>
+              <th scope="row">高校生以下</th>
+              <td>無料</td>
+              <td>無料</td>
+              <td>生徒手帳・学生証等をご提示ください</td>
+            </tr>
+            <tr>
+              <th scope="row">障がい者手帳をお持ちの方</th>
+              <td>無料</td>
+              <td>無料</td>
+              <td>付添者1名まで無料（手帳またはミライロIDをご提示ください）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <ul class="vs-bullets reveal">
+        <li>料金はいずれも税込表示です。</li>
+        <li>団体（10名以上）でのご来館は、事前のご連絡をおすすめいたします。学校・団体プログラムは <a href="group-contact.html" class="ct-inline-link">団体鑑賞・プログラムのお問い合わせ</a> をご覧ください。</li>
+        <li>一度お支払いいただいた観覧料は、当館の都合による休館を除き返金いたしかねます。</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ Access & Parking ============ -->
+  <section class="vs-sec vs-sec--white" id="access" aria-labelledby="accessTitle">
+    <div class="vs-sec__inner">
+      <div class="vs-sec__head reveal">
+        <p class="eyebrow">ACCESS &amp; PARKING</p>
+        <h2 id="accessTitle" class="h-serif" data-split>アクセス・駐車場</h2>
+      </div>
+
+      <div class="vs-access-grid reveal">
+        <div class="vs-access-media parallax-frame">
+          <img src="images/hero-1.jpg" alt="緑に囲まれた青澄美術館のエントランス周辺" data-parallax="0.08">
+        </div>
+
+        <dl class="arch-spec vs-access-dl">
+          <div>
+            <dt>所在地</dt>
+            <dd>〒860-0000 熊本県熊本市中央区青澄町1-2-3</dd>
+          </div>
+          <div>
+            <dt>公共交通機関</dt>
+            <dd>最寄り駅より徒歩約10分。市内路線バス「青澄美術館前」下車すぐ。</dd>
+          </div>
+          <div>
+            <dt>お車・駐車場</dt>
+            <dd>美術館併設駐車場（普通車 45台／障がい者用 3台）をご利用いただけます。満車時は近隣のコインパーキングをご利用ください。</dd>
+          </div>
+          <div>
+            <dt>大型バス</dt>
+            <dd>乗降スペースおよび駐車枠は事前予約制です。ご来館の1週間前までに <a href="group-contact.html" class="ct-inline-link">団体鑑賞・プログラムのお問い合わせ</a> よりご相談ください。</dd>
+          </div>
+          <div>
+            <dt>お問い合わせ</dt>
+            <dd>代表電話：<a href="tel:0960000000" class="ct-inline-link">096-000-0000</a>（10:00〜17:00／休館日を除く）</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Facilities & Etiquette ============ -->
+  <section class="vs-sec vs-sec--warm" id="facilities" aria-labelledby="facTitle">
+    <div class="vs-sec__inner">
+      <div class="vs-sec__head reveal">
+        <p class="eyebrow">FACILITIES &amp; ETIQUETTE</p>
+        <h2 id="facTitle" class="h-serif" data-split>館内設備・ご来館にあたって</h2>
+      </div>
+
+      <div class="vs-cards reveal">
+        <article class="vs-card">
+          <h3 class="h-serif">バリアフリー・貸出</h3>
+          <p>全館エレベーター完備、多目的トイレ（オストメイト対応・ベビーシート併設）を備えています。車いす・ベビーカーの無料貸出（1階受付）もご利用いただけます。</p>
+        </article>
+        <article class="vs-card">
+          <h3 class="h-serif">コインロッカー・クローク</h3>
+          <p>1階エントランスに返却式のコインロッカー（大型スーツケース対応あり）がございます。ロッカーに入らないお荷物は受付にてお預かりします。</p>
+        </article>
+        <article class="vs-card">
+          <h3 class="h-serif">ミュージアムショップ・カフェ</h3>
+          <p>展覧会図録やオリジナルグッズを取り揃えたショップ、中庭を望むカフェを併設しています。館内でのご飲食はカフェおよび指定の休憩スペースにてお願いいたします。</p>
+        </article>
+        <article class="vs-card">
+          <h3 class="h-serif">撮影・鑑賞マナー</h3>
+          <p>コレクション展示室ではフラッシュ・三脚・自撮り棒を使用しない個人利用の撮影が可能です。作品には手を触れず、展示室では携帯電話をマナーモードに設定のうえ静かにご鑑賞ください。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ Accordion ============ -->
+  <section class="guide vs-faq-sec" aria-labelledby="visitFaqTitle">
+    <div class="guide__head reveal">
+      <p class="eyebrow">FAQ</p>
+      <h2 id="visitFaqTitle" class="h-serif" data-split>よくあるご質問</h2>
+      <p>ご来館前に多く寄せられるご質問です。その他のご不明点は <a href="contact.html" class="ct-inline-link">お問い合わせ</a> よりお尋ねください。</p>
+    </div>
+    <div class="accordion" data-accordion="single">
+      <div class="accordion__item">
+        <h3><button class="accordion__trigger" type="button" aria-expanded="true" aria-controls="v-acc-1" id="v-acc-btn-1">開館時間・休館日を教えてください。<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel" id="v-acc-1" role="region" aria-labelledby="v-acc-btn-1"><div><p>開館時間は10:00〜17:00（入館は16:30まで）です。休館日は毎週月曜日（祝日の場合は翌平日）および年末年始（12月29日〜1月3日）です。</p></div></div>
+      </div>
+      <div class="accordion__item">
+        <h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="v-acc-2" id="v-acc-btn-2">再入館はできますか？<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel" id="v-acc-2" role="region" aria-labelledby="v-acc-btn-2"><div><p>当日有効の観覧券（または半券）をお持ちいただければ、同日中に限り再入館いただけます。カフェのご利用や休憩の際もご提示ください。</p></div></div>
+      </div>
+      <div class="accordion__item">
+        <h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="v-acc-3" id="v-acc-btn-3">館内での写真撮影はできますか？<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel" id="v-acc-3" role="region" aria-labelledby="v-acc-btn-3"><div><p>コレクション展示室では、フラッシュ・三脚を使用しない個人利用の撮影が可能です。特別展は作品や借用元の規定により撮影不可の場合がございますので、会場の案内表示をご確認ください。</p></div></div>
+      </div>
+      <div class="accordion__item">
+        <h3><button class="accordion__trigger" type="button" aria-expanded="false" aria-controls="v-acc-4" id="v-acc-btn-4">子ども連れでも利用しやすいですか？<span class="accordion__icon" aria-hidden="true"></span></button></h3>
+        <div class="accordion__panel" id="v-acc-4" role="region" aria-labelledby="v-acc-btn-4"><div><p>はい、ベビーカーの貸出や授乳・おむつ替えスペースをご用意しております。また、親子で参加できるワークショップも随時開催していますので <a href="programs.html" class="ct-inline-link">教育・体験プログラム</a> をご覧ください。</p></div></div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21"/><path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20"/><path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18"/><path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19"/>
+      </svg>
+      <span class="logo__text"><span class="logo__ja">青澄美術館</span><span class="logo__en">AOZUMI MUSEUM OF ART</span></span>
+    </div>
+    <p class="footer__tag">美と出会い、心が澄んでいく。</p>
+    <ul class="footer__nav">
+      <li><a href="about.html">美術館について</a></li><li><a href="index.html#exhibitions">展覧会</a></li><li><a href="collection.html">コレクション</a></li>
+      <li><a href="visit.html">ご利用案内</a></li><li><a href="programs.html">教育・体験プログラム</a></li>
+      <li><a href="index.html#shop">ミュージアムショップ</a></li><li><a href="contact.html">お問い合わせ</a></li>
+    </ul>
+    <ul class="footer__sns">
+      <li><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2Zm-1.2 18h1.9L7 3.9H5L17 20Z"/></svg></a></li>
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></svg></a></li>
+    </ul>
+  </div>
+  <div class="footer__bottom">
+    <small>© AOZUMI MUSEUM OF ART. All Rights Reserved.</small>
+    <a class="to-top" href="#top" aria-label="ページ上部へ戻る">︿</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

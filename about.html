@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>青澄美術館について | 青澄美術館 AOZUMI MUSEUM OF ART</title>
+  <meta name="description" content="芸術と人をつなぐ場所。青澄美術館の理念、建築と空間、館長ご挨拶、館内施設・沿革をご紹介します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="about.css">
+</head>
+
+<body>
+
+  <!-- ============ Header ============ -->
+  <header class="site-header" id="siteHeader">
+    <a class="logo" href="index.html" aria-label="青澄美術館 トップへ">
+      <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor"
+        stroke-width="1.6">
+        <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21" />
+        <path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20" />
+        <path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18" />
+        <path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19" />
+      </svg>
+      <span class="logo__text">
+        <span class="logo__ja">青澄美術館</span>
+        <span class="logo__en">AOZUMI MUSEUM OF ART</span>
+      </span>
+    </a>
+
+    <nav class="gnav" aria-label="グローバルナビゲーション">
+      <ul>
+        <li><a href="exhibitions.html">展覧会</a></li>
+        <li><a href="collection.html">コレクション</a></li>
+        <li><a href="about.html">美術館について</a></li>
+        <li><a href="visit.html">ご利用案内</a></li>
+        <li><a href="programs.html">教育・体験プログラム</a></li>
+        <li><a href="shop.html">ミュージアムショップ</a></li>
+      </ul>
+    </nav>
+
+    <div class="header-tools">
+      <a class="btn-contact" href="index.html#contact">
+        <svg viewBox="0 0 20 16" width="14" height="12" aria-hidden="true" fill="none" stroke="currentColor"
+          stroke-width="1.4">
+          <rect x="1" y="1" width="18" height="14" />
+          <path d="m1 2 9 7 9-7" />
+        </svg>
+        お問い合わせ
+      </a>
+      <button class="icon-btn" type="button" aria-label="検索">
+        <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5"
+          aria-hidden="true">
+          <circle cx="8.5" cy="8.5" r="6" />
+          <path d="m13 13 5 5" />
+        </svg>
+      </button>
+      <button class="hamburger" id="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false"
+        aria-controls="drawer">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Drawer (mobile menu) -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+     <nav aria-label="モバイルメニュー">
+      <ul>
+        <li><a href="exhibitions.html"><small>EXHIBITIONS</small>展覧会</a></li>
+        <li><a href="collection.html"><small>COLLECTION</small>コレクション</a></li>
+        <li><a href="about.html"><small>ABOUT</small>美術館について</a></li>
+        <li><a href="visit.html"><small>VISIT</small>ご利用案内</a></li>
+        <li><a href="programs.html"><small>PROGRAMS</small>教育・体験プログラム</a></li>
+        <li><a href="shop.html"><small>SHOP</small>ミュージアムショップ</a></li>
+        <li><a href="contact.html"><small>CONTACT</small>お問い合わせ</a></li>
+      </ul>
+    </nav>
+  </div>
+
+  <main id="top">
+
+    <!-- ============ Subpage Hero ============ -->
+    <section class="page-hero">
+      <div class="page-hero__inner">
+        <nav class="breadcrumb" aria-label="パンくずリスト">
+          <ol>
+            <li><a href="index.html">TOP</a></li>
+            <li aria-current="page">青澄美術館について</li>
+          </ol>
+        </nav>
+        <p class="eyebrow">ABOUT THE MUSEUM</p>
+        <h1 class="page-hero__title" data-split data-split-delay="120">青澄美術館について</h1>
+        <p class="page-hero__lead reveal">美と出会い、心が澄んでいく場所として。<br>自然・建築・芸術が静かに響き合う美術館の歩みと理念をご紹介します。</p>
+      </div>
+
+      <div class="page-hero__visual parallax-frame">
+        <img src="images/hero-1.jpg" alt="水盤と緑に囲まれた青澄美術館の佇まい" data-parallax="0.14">
+      </div>
+
+      <!-- ページ内目次ナビ -->
+      <nav class="anchor-nav" aria-label="ページ内メニュー">
+        <ul>
+          <li><a href="#philosophy">理念・コンセプト</a></li>
+          <li><a href="#architecture">建築と空間</a></li>
+          <li><a href="#message">館長ご挨拶</a></li>
+          <li><a href="#facilities">館内施設</a></li>
+          <li><a href="#overview">館の概要・沿革</a></li>
+        </ul>
+      </nav>
+    </section>
+
+    <!-- ============ 01. Philosophy ============ -->
+    <section class="about-section about-philosophy" id="philosophy" aria-labelledby="philTitle">
+      <div class="about-container">
+        <div class="about-split">
+          <div class="about-split__head reveal">
+            <span class="sec-num">01</span>
+            <p class="eyebrow">PHILOSOPHY</p>
+            <h2 id="philTitle" class="h-serif" data-split>芸術と人をつなぐ場所</h2>
+          </div>
+          <div class="about-split__body reveal">
+            <p class="lead-copy">慌ただしい日常から一歩足を踏み入れたとき、<br>ふと呼吸が深くなるような余白をつくりたい。</p>
+            <p>青澄美術館は、2014年の開館以来「美と出会い、心が澄んでいく」を理念に掲げ、近代から現代に至る国内外の絵画・彫刻・工芸作品を収集・展示してまいりました。</p>
+            <p>
+              私たちが大切にしているのは、作品をただ「見る」だけでなく、作品と自分自身の内面が静かに対話する時間です。季節ごとに表情を変える庭園の木々や、時間帯によって移ろう自然光とともに、訪れるたびに新しい発見と安らぎに出会える場所を目指しています。
+            </p>
+          </div>
+        </div>
+
+        <!-- 3つの柱 -->
+        <ul class="pillars reveal">
+          <li class="pillar">
+            <span class="pillar__en">COLLECT &amp; PRESERVE</span>
+            <h3 class="pillar__ja">収集と保存</h3>
+            <p>「光・水・静寂」をテーマに厳選した約1,200点のコレクションを収蔵し、次代へと確実に継承します。</p>
+          </li>
+          <li class="pillar">
+            <span class="pillar__en">CURATE &amp; DIALOGUE</span>
+            <h3 class="pillar__ja">企画と対話</h3>
+            <p>時代やジャンルの枠を超えた企画展を通じ、作品同士、そして鑑賞者との新たな対話を生み出します。</p>
+          </li>
+          <li class="pillar">
+            <span class="pillar__en">OPEN TO ALL</span>
+            <h3 class="pillar__ja">開かれた学び</h3>
+            <p>子どもから大人まで、誰もが芸術に親しめるワークショップやレクチャーを年間を通じて開催しています。</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ 02. Architecture ============ -->
+    <section class="about-section about-arch" id="architecture" aria-labelledby="archTitle">
+      <div class="about-container">
+        <div class="sec-header reveal">
+          <span class="sec-num">02</span>
+          <p class="eyebrow">ARCHITECTURE &amp; SPACE</p>
+          <h2 id="archTitle" class="h-serif" data-split>建築と空間</h2>
+        </div>
+
+        <div class="arch-feature">
+          <div class="arch-feature__media parallax-frame">
+            <img src="images/architecture.jpg" alt="コンクリートの展示空間と自然光" data-parallax="0.1">
+          </div>
+          <div class="arch-feature__text reveal">
+            <h3 class="arch-feature__title">光と影を織り込む、<br>回廊の建築</h3>
+            <p>建築家・佐伯澄夫の設計による本館は、打ち放しコンクリートの端正な水平線と、敷地を囲む水盤・雑木林が溶け合うように佇んでいます。</p>
+            <p>展示室には北側からのやわらかな自然光を取り入れるトップライトを採用。朝・昼・夕と刻一刻と変化する光が、絵画や彫刻の表情に繊細な陰影をもたらします。</p>
+            <dl class="arch-spec">
+              <div>
+                <dt>設計</dt>
+                <dd>佐伯澄夫建築設計事務所</dd>
+              </div>
+              <div>
+                <dt>竣工</dt>
+                <dd>2014年3月</dd>
+              </div>
+              <div>
+                <dt>延床面積</dt>
+                <dd>4,820 ㎡（地上2階・地下1階）</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+
+        <div class="arch-gallery">
+          <figure class="arch-card reveal">
+            <div class="arch-card__img"><img src="images/about.jpg" alt="水盤に面したガラスの回廊"></div>
+            <figcaption>
+              <strong>水盤の回廊（Water Gallery）</strong>
+              <span>展示室と展示室をつなぐガラス張りの回廊。水面に映る空と緑が、鑑賞の合間に心を整えます。</span>
+            </figcaption>
+          </figure>
+          <figure class="arch-card reveal">
+            <div class="arch-card__img"><img src="images/hero-2.jpg" alt="自然光が差し込む第1展示室"></div>
+            <figcaption>
+              <strong>第1展示室（Light Hall）</strong>
+              <span>天井高6.5mの開放的な空間。ルーバー越しに降り注ぐ自然光が作品の色彩を忠実に浮かび上がらせます。</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 03. Message ============ -->
+    <section class="about-section about-message" id="message" aria-labelledby="msgTitle">
+      <div class="about-container">
+        <div class="message-box reveal">
+          <div class="message-box__media">
+            <img src="images/director.jpg" alt="青澄美術館 館長 篠原 悠真">
+          </div>
+          <div class="message-box__body">
+            <span class="sec-num">03</span>
+            <p class="eyebrow">MESSAGE</p>
+            <h2 id="msgTitle" class="h-serif">館長ご挨拶</h2>
+            <p class="message-box__quote">「一枚の絵の前に立ち止まる時間が、明日を生きる静かな力になる。」</p>
+            <p>情報が絶え間なく流れ続ける現代において、ただ静かに美しいものと向き合う時間は、何にも代えがたい贅沢であり、同時に私たちに不可欠な営みでもあります。</p>
+            <p>
+              青澄美術館は、特別な知識がなくても、どなたでも気軽に訪れ、思い思いの時間を過ごせる「心の庭」でありたいと願っています。水辺の風を感じ、作品と語らい、お帰りの際には少しだけ心が澄み渡っている——そんな体験をお届けできれば幸いです。
+            </p>
+            <p class="message-box__sign">青澄美術館 館長 <strong>篠原 悠真</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 04. Facilities ============ -->
+    <section class="about-section about-facilities" id="facilities" aria-labelledby="facTitle">
+      <div class="about-container">
+        <div class="sec-header reveal">
+          <span class="sec-num">04</span>
+          <p class="eyebrow">FACILITIES</p>
+          <h2 id="facTitle" class="h-serif" data-split>館内施設のご案内</h2>
+        </div>
+
+        <div class="fac-grid">
+          <article class="fac-card reveal">
+            <div class="fac-card__img"><img src="images/visit.jpg" alt="ミュージアムカフェ 水音"></div>
+            <div class="fac-card__body">
+              <p class="eyebrow">MUSEUM CAFE</p>
+              <h3>カフェ「水音（みなと）」</h3>
+              <p>水盤を望むテラス席を備えたカフェ。自家焙煎のコーヒーや季節の果実を使ったケーキをご用意しています。カフェのみのご利用も可能です。</p>
+              <p class="fac-card__meta">営業時間：10:00 – 17:00（L.O. 16:30）</p>
+            </div>
+          </article>
+
+          <article class="fac-card reveal">
+            <div class="fac-card__img"><img src="images/shop.jpg" alt="ミュージアムショップ"></div>
+            <div class="fac-card__body">
+              <p class="eyebrow">MUSEUM SHOP</p>
+              <h3>ミュージアムショップ</h3>
+              <p>展覧会図録や収蔵作品のポストカードをはじめ、地域の工芸作家とコラボレーションしたオリジナルの器や文具を取り揃えています。</p>
+              <p class="fac-card__meta">営業時間：10:00 – 17:00</p>
+            </div>
+          </article>
+
+          <article class="fac-card reveal">
+            <div class="fac-card__img"><img src="images/library.jpg" alt="アートライブラリー"></div>
+            <div class="fac-card__body">
+              <p class="eyebrow">ART LIBRARY</p>
+              <h3>アートライブラリー</h3>
+              <p>国内外の美術書や展覧会カタログ約15,000冊を自由に閲覧できる図書室です。作品鑑賞後の調べものにもご利用いただけます。</p>
+              <p class="fac-card__meta">利用時間：10:00 – 16:30（閲覧無料）</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ 05. Overview & History ============ -->
+    <section class="about-section about-overview" id="overview" aria-labelledby="ovTitle">
+      <div class="about-container">
+        <div class="overview-grid">
+          <div class="reveal">
+            <span class="sec-num">05</span>
+            <p class="eyebrow">OVERVIEW</p>
+            <h2 id="ovTitle" class="h-serif" data-split>館の概要</h2>
+            <dl class="spec-table">
+              <div>
+                <dt>名称</dt>
+                <dd>青澄美術館（AOZUMI MUSEUM OF ART）</dd>
+              </div>
+              <div>
+                <dt>運営</dt>
+                <dd>公益財団法人 青澄芸術文化財団</dd>
+              </div>
+              <div>
+                <dt>開館</dt>
+                <dd>2014年4月12日</dd>
+              </div>
+              <div>
+                <dt>所在地</dt>
+                <dd>〒248-0000 神奈川県鎌倉市青澄 2-14-8</dd>
+              </div>
+              <div>
+                <dt>開館時間</dt>
+                <dd>10:00～17:00（最終入館 16:30）</dd>
+              </div>
+              <div>
+                <dt>休館日</dt>
+                <dd>毎週月曜日（祝日の場合は翌平日）、展示替期間、年末年始</dd>
+              </div>
+              <div>
+                <dt>TEL</dt>
+                <dd>0467-00-1234（代表）</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="reveal">
+            <span class="sec-num">06</span>
+            <p class="eyebrow">HISTORY</p>
+            <h2 class="h-serif" data-split>沿革</h2>
+            <ol class="history-list">
+              <li><time>2011.06</time><span>公益財団法人 青澄芸術文化財団 設立</span></li>
+              <li><time>2014.03</time><span>本館建築竣工（設計：佐伯澄夫）</span></li>
+              <li><time>2014.04</time><span>青澄美術館 開館。開館記念展「光と水へのまなざし」開催</span></li>
+              <li><time>2018.10</time><span>アートライブラリーおよび教育普及プログラム室を増設</span></li>
+              <li><time>2024.04</time><span>開館10周年を迎え、収蔵品総数が1,200点を超える</span></li>
+            </ol>
+          </div>
+        </div>
+
+        <!-- 下部ナビゲーション -->
+        <div class="about-cta reveal">
+          <a class="btn-outline" href="index.html#visit">ご利用案内・アクセスを見る <i aria-hidden="true"></i></a>
+          <a class="btn-solid" href="index.html#exhibitions">開催中の展覧会を見る <i aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============ Footer ============ -->
+  <footer class="site-footer" id="contact">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor"
+          stroke-width="1.6">
+          <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21" />
+          <path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20" />
+          <path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18" />
+          <path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19" />
+        </svg>
+        <span class="logo__text"><span class="logo__ja">青澄美術館</span><span class="logo__en">AOZUMI MUSEUM OF
+            ART</span></span>
+      </div>
+      <p class="footer__tag">美と出会い、心が澄んでいく。</p>
+      <ul class="footer__nav">
+        <li><a href="about.html">美術館について</a></li>
+        <li><a href="index.html#exhibitions">展覧会</a></li>
+        <li><a href="collection.html">コレクション</a></li>
+        <li><a href="index.html#visit">ご利用案内</a></li>
+        <li><a href="programs.html">教育・体験プログラム</a></li>
+        <li><a href="index.html#shop">ミュージアムショップ</a></li>
+        <li><a href="contact.html">お問い合わせ</a></li>
+      </ul>
+      <ul class="footer__sns">
+        <li><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+              <path
+                d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2Zm-1.2 18h1.9L7 3.9H5L17 20Z" />
+            </svg></a></li>
+        <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none"
+              stroke="currentColor" stroke-width="1.6">
+              <rect x="3" y="3" width="18" height="18" rx="5" />
+              <circle cx="12" cy="12" r="4" />
+              <circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none" />
+            </svg></a></li>
+        <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+              <path
+                d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z" />
+            </svg></a></li>
+      </ul>
+    </div>
+    <div class="footer__bottom">
+      <small>© AOZUMI MUSEUM OF ART. All Rights Reserved.</small>
+      <a class="to-top" href="#top" aria-label="ページ上部へ戻る">︿</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

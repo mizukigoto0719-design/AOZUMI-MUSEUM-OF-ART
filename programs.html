@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>教育・体験プログラム | 青澄美術館 AOZUMI MUSEUM OF ART</title>
+  <meta name="description" content="芸術を、もっと身近に。年齢や経験を問わず楽しめるワークショップやギャラリートークなど、青澄美術館の教育・体験プログラムをご案内します。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Noto+Sans+JP:wght@400;500&family=Noto+Serif+JP:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ Header ============ -->
+<header class="site-header" id="siteHeader">
+  <a class="logo" href="index.html" aria-label="青澄美術館 トップへ">
+    <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+      <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21"/>
+      <path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20"/>
+      <path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18"/>
+      <path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19"/>
+    </svg>
+    <span class="logo__text">
+      <span class="logo__ja">青澄美術館</span>
+      <span class="logo__en">AOZUMI MUSEUM OF ART</span>
+    </span>
+  </a>
+
+  <nav class="gnav" aria-label="グローバルナビゲーション">
+      <ul>
+        <li><a href="exhibitions.html">展覧会</a></li>
+        <li><a href="collection.html">コレクション</a></li>
+        <li><a href="about.html">美術館について</a></li>
+        <li><a href="visit.html">ご利用案内</a></li>
+        <li><a href="programs.html">教育・体験プログラム</a></li>
+        <li><a href="shop.html">ミュージアムショップ</a></li>
+      </ul>
+    </nav>
+
+  <div class="header-tools">
+    <a class="btn-contact" href="index.html#contact">
+      <svg viewBox="0 0 20 16" width="14" height="12" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="1" y="1" width="18" height="14"/><path d="m1 2 9 7 9-7"/></svg>
+      お問い合わせ
+    </a>
+    <button class="icon-btn" type="button" aria-label="検索">
+      <svg viewBox="0 0 20 20" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><circle cx="8.5" cy="8.5" r="6"/><path d="m13 13 5 5"/></svg>
+    </button>
+    <button class="hamburger" id="hamburger" type="button" aria-label="メニューを開く" aria-expanded="false" aria-controls="drawer">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Drawer (mobile menu) -->
+<div class="drawer" id="drawer" aria-hidden="true">
+  <nav aria-label="モバイルメニュー">
+      <ul>
+        <li><a href="exhibitions.html"><small>EXHIBITIONS</small>展覧会</a></li>
+        <li><a href="collection.html"><small>COLLECTION</small>コレクション</a></li>
+        <li><a href="about.html"><small>ABOUT</small>美術館について</a></li>
+        <li><a href="visit.html"><small>VISIT</small>ご利用案内</a></li>
+        <li><a href="programs.html"><small>PROGRAMS</small>教育・体験プログラム</a></li>
+        <li><a href="shop.html"><small>SHOP</small>ミュージアムショップ</a></li>
+        <li><a href="contact.html"><small>CONTACT</small>お問い合わせ</a></li>
+      </ul>
+    </nav>
+</div>
+
+<main class="subpage" id="top">
+
+  <!-- ============ Page Hero ============ -->
+  <section class="page-hero">
+    <div class="page-hero__inner">
+      <nav class="breadcrumb" aria-label="パンくずリスト">
+        <ol>
+          <li><a href="index.html">TOP</a></li>
+          <li aria-current="page">LEARNING &amp; PROGRAMS</li>
+        </ol>
+      </nav>
+      <h1 class="page-hero__title" data-split>LEARNING &amp; PROGRAMS</h1>
+      <p class="page-hero__sub">教育・体験プログラム</p>
+      <p class="page-hero__lead">芸術を、もっと身近に。<br>年齢や経験を問わず楽しめる、対話と創造のプログラムを開催しています。</p>
+    </div>
+  </section>
+
+  <!-- ============ Philosophy / Intro ============ -->
+  <section class="prog-intro">
+    <div class="prog-intro__inner reveal">
+      <div class="prog-intro__media parallax-frame">
+        <img src="images/education.jpg" alt="学芸員と一緒に作品を鑑賞する子どもたち" data-parallax="0.08">
+      </div>
+      <div class="prog-intro__body">
+        <p class="eyebrow">OUR APPROACH</p>
+        <h2 class="h-serif" data-split>「見る」から「感じる・つくる」へ</h2>
+        <p>美術鑑賞に、決まった正解はありません。青澄美術館では、作品の前で感じた疑問や発見を言葉にして分かち合う「対話型鑑賞」や、素材に触れて表現する「創作ワークショップ」を通じて、一人ひとりの感性がひらく時間をお届けしています。</p>
+        <p>はじめて美術館を訪れるお子さまから、より深く学びたい大人の方まで、どなたでも気軽にご参加いただけます。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ Programs List & Filter ============ -->
+  <section class="prog-list-sec" aria-labelledby="progListTitle">
+    <div class="prog-list-sec__inner">
+      <div class="prog-list-sec__head reveal">
+        <p class="eyebrow">UPCOMING &amp; REGULAR PROGRAMS</p>
+        <h2 id="progListTitle" class="h-serif">開催中のプログラム</h2>
+      </div>
+
+      <!-- Category Filter -->
+      <div class="news-filter" role="tablist" aria-label="プログラム種別絞り込み">
+        <button class="news-filter__btn is-active" type="button" role="tab" aria-selected="true" data-prog-filter="all">すべて</button>
+        <button class="news-filter__btn" type="button" role="tab" aria-selected="false" data-prog-filter="kids">子ども・親子向け</button>
+        <button class="news-filter__btn" type="button" role="tab" aria-selected="false" data-prog-filter="workshop">ワークショップ</button>
+        <button class="news-filter__btn" type="button" role="tab" aria-selected="false" data-prog-filter="talk">ギャラリートーク・講座</button>
+      </div>
+
+      <div class="prog-grid" id="progArchiveGrid">
+
+        <!-- Program 1 -->
+        <article class="prog-card reveal" data-cat="kids">
+          <div class="prog-card__media">
+            <img src="images/education.jpg" alt="こどもアート探検隊の様子">
+            <span class="prog-card__badge">子ども・親子向け</span>
+          </div>
+          <div class="prog-card__body">
+            <p class="prog-card__date">毎週土曜 10:30–11:30 ／ 申込不要</p>
+            <h3 class="h-serif">こどもアート探検隊 — 作品とおしゃべりしよう</h3>
+            <p class="prog-card__text">エデュケーター（教育普及担当）と一緒に展示室をめぐり、絵の中に隠れた物語や色のひみつを発見する対話型鑑賞ツアーです。</p>
+            <dl class="prog-card__meta">
+              <div><dt>対象</dt><dd>小学生（保護者同伴可）</dd></div>
+              <div><dt>参加費</dt><dd>無料（保護者は要観覧券）</dd></div>
+            </dl>
+            <button type="button" class="btn-outline btn-outline--sm js-modal"
+              data-eyebrow="KIDS & FAMILY PROGRAM"
+              data-title="こどもアート探検隊 — 作品とおしゃべりしよう"
+              data-meta="開催日時：毎週土曜日 10:30–11:30／定員：各回10名（当日先着順）"
+              data-desc="「この人は何を考えているんだろう？」「どんな音が聞こえてきそう？」——正解のない問いかけを通して、子どもたちの自由な観察眼と想像力を引き出します。開始10分前に1階エントランスへお集まりください。">
+              詳細を見る <i aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Program 2 -->
+        <article class="prog-card reveal" data-cat="workshop">
+          <div class="prog-card__media">
+            <img src="images/exhibition-main.jpg" alt="光と色彩のアトリエ ワークショップ">
+            <span class="prog-card__badge">ワークショップ</span>
+          </div>
+          <div class="prog-card__body">
+            <p class="prog-card__date">2026年12月20日（日） 13:30–16:00 ／ 要事前申込</p>
+            <h3 class="h-serif">光と色彩のアトリエ — 透明水彩で描く冬の光</h3>
+            <p class="prog-card__text">開催中の特別展「光を描く、色彩の記憶」に関連し、にじみや重ね塗りの技法を使って光あふれる風景を描く実技講座です。</p>
+            <dl class="prog-card__meta">
+              <div><dt>対象</dt><dd>中学生～一般（初心者歓迎）</dd></div>
+              <div><dt>参加費</dt><dd>1,500円（画材費込・観覧券別途）</dd></div>
+            </dl>
+            <button type="button" class="btn-outline btn-outline--sm js-modal"
+              data-eyebrow="WORKSHOP"
+              data-title="光と色彩のアトリエ — 透明水彩で描く冬の光"
+              data-meta="開催日時：2026年12月20日（日）13:30–16:00／会場：地下1階 アトリエ／定員：16名"
+              data-desc="画家が光をとらえる視点について展示室で解説を受けたあと、アトリエで透明水彩の制作を行います。画材はすべて美術館でご用意しますので、手ぶらでご参加いただけます。お申し込みはお問い合わせフォームより受け付けています。">
+              詳細を見る <i aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Program 3 -->
+        <article class="prog-card reveal" data-cat="talk">
+          <div class="prog-card__media">
+            <img src="images/hero-2.jpg" alt="学芸員によるギャラリートーク">
+            <span class="prog-card__badge">ギャラリートーク・講座</span>
+          </div>
+          <div class="prog-card__body">
+            <p class="prog-card__date">毎月第2・第4日曜 14:00–14:45 ／ 申込不要</p>
+            <h3 class="h-serif">学芸員によるギャラリートーク</h3>
+            <p class="prog-card__text">展覧会を担当した学芸員が、作品の見どころや制作背景、展示構成の意図などをわかりやすくお話しします。</p>
+            <dl class="prog-card__meta">
+              <div><dt>対象</dt><dd>どなたでも</dd></div>
+              <div><dt>参加費</dt><dd>無料（要当日観覧券）</dd></div>
+            </dl>
+            <button type="button" class="btn-outline btn-outline--sm js-modal"
+              data-eyebrow="GALLERY TALK"
+              data-title="学芸員によるギャラリートーク"
+              data-meta="開催日時：毎月第2・第4日曜日 14:00–14:45／集合場所：企画展示室入口"
+              data-desc="予約不要でご参加いただける約45分の展示解説です。作品の細部に宿る筆致や修復エピソードなど、図録だけでは味わえない生きた解説をお楽しみいただけます。">
+              詳細を見る <i aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Program 4 -->
+        <article class="prog-card reveal" data-cat="kids">
+          <div class="prog-card__media">
+            <img src="images/about.jpg" alt="あかちゃんといっしょに美術館">
+            <span class="prog-card__badge">子ども・親子向け</span>
+          </div>
+          <div class="prog-card__body">
+            <p class="prog-card__date">毎月第1水曜 10:30–12:00 ／ 要事前申込</p>
+            <h3 class="h-serif">あかちゃんといっしょに美術館</h3>
+            <p class="prog-card__text">0歳～未就学児のお子さまと保護者の方が、周囲に気兼ねなくゆったりと作品を鑑賞できるファミリー優先タイムです。</p>
+            <dl class="prog-card__meta">
+              <div><dt>対象</dt><dd>0歳～未就学児とその保護者</dd></div>
+              <div><dt>参加費</dt><dd>保護者のみ要観覧券（お子さま無料）</dd></div>
+            </dl>
+            <button type="button" class="btn-outline btn-outline--sm js-modal"
+              data-eyebrow="FAMILY PROGRAM"
+              data-title="あかちゃんといっしょに美術館"
+              data-meta="開催日時：毎月第1水曜日 10:30–12:00／定員：各回8組"
+              data-desc="ベビーカーでのご入場はもちろん、授乳室やおむつ替えスペースも完備しています。スタッフが鑑賞のサポートを行いますので、小さなお子さま連れでも安心してお楽しみいただけます。">
+              詳細を見る <i aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Program 5 -->
+        <article class="prog-card reveal" data-cat="workshop">
+          <div class="prog-card__media">
+            <img src="images/collection-2.png" alt="粘土でつくる静けさのかたち">
+            <span class="prog-card__badge">ワークショップ</span>
+          </div>
+          <div class="prog-card__body">
+            <p class="prog-card__date">2027年1月17日（日） 13:30–15:30 ／ 要事前申込</p>
+            <h3 class="h-serif">手びねりでつくる「光の器」</h3>
+            <p class="prog-card__text">コレクションの彫刻作品を観察したあと、白粘土を使ってキャンドルや自然光を透過させる小さなオブジェを制作します。</p>
+            <dl class="prog-card__meta">
+              <div><dt>対象</dt><dd>小学生～大人（小学3年生以下は保護者同伴）</dd></div>
+              <div><dt>参加費</dt><dd>1,200円（材料費込）</dd></div>
+            </dl>
+            <button type="button" class="btn-outline btn-outline--sm js-modal"
+              data-eyebrow="WORKSHOP"
+              data-title="手びねりでつくる「光の器」"
+              data-meta="開催日時：2027年1月17日（日）13:30–15:30／定員：14名"
+              data-desc="彫刻の陰影や立体感を体感する造形ワークショップです。完成した作品は乾燥・焼成のうえ、後日美術館にてお渡しいたします。">
+              詳細を見る <i aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+
+        <!-- Program 6 -->
+        <article class="prog-card reveal" data-cat="talk">
+          <div class="prog-card__media">
+            <img src="images/architecture.jpg" alt="建築と光を巡るナイトツアー">
+            <span class="prog-card__badge">ギャラリートーク・講座</span>
+          </div>
+          <div class="prog-card__body">
+            <p class="prog-card__date">2027年2月6日（土） 17:15–18:15 ／ 要事前申込</p>
+            <h3 class="h-serif">夕暮れの建築ガイドツアー</h3>
+            <p class="prog-card__text">閉館後の静かな館内を巡りながら、自然光から照明へと移り変わる建築空間の魅力と設計の工夫を解説します。</p>
+            <dl class="prog-card__meta">
+              <div><dt>対象</dt><dd>高校生～一般</dd></div>
+              <div><dt>参加費</dt><dd>1,000円（当日の観覧券提示で500円）</dd></div>
+            </dl>
+            <button type="button" class="btn-outline btn-outline--sm js-modal"
+              data-eyebrow="ARCHITECTURE TOUR"
+              data-title="夕暮れの建築ガイドツアー"
+              data-meta="開催日時：2027年2月6日（土）17:15–18:15／定員：15名"
+              data-desc="水盤に映る夕景とライトアップされた回廊など、通常の開館時間とは異なる表情を見せる閉館後の美術館を特別にご案内します。">
+              詳細を見る <i aria-hidden="true"></i>
+            </button>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ School & Group Support ============ -->
+  <section class="prog-school" aria-labelledby="schoolTitle">
+    <div class="prog-school__inner reveal">
+      <div class="prog-school__head">
+        <p class="eyebrow">FOR SCHOOLS &amp; GROUPS</p>
+        <h2 id="schoolTitle" class="h-serif">学校・団体でのご利用</h2>
+      </div>
+      <div class="prog-school__body">
+        <p>青澄美術館では、小・中・高等学校の校外学習や大学ゼミ、地域団体の鑑賞プログラムを受け入れています。児童・生徒の発達段階や授業のねらいに合わせた対話型鑑賞プログラムのご提案や、教員の方向けの事前下見・打ち合わせにも対応しております。</p>
+        <ul class="prog-school__notes">
+          <li>教育活動の一環として来館される小・中・高校生および引率教員の方は観覧料が免除されます。</li>
+          <li>ご来館希望日の1か月前までにお申し込みください。</li>
+        </ul>
+        <a class="btn-solid" href="group-contact.html">団体鑑賞・プログラムのお問い合わせ <i aria-hidden="true"></i></a>
+      </div>
+    </div>
+
+    <div class="news-archive__back">
+      <a class="btn-outline" href="index.html">トップページへ戻る <i aria-hidden="true"></i></a>
+    </div>
+  </section>
+
+</main>
+
+<!-- ============ Footer ============ -->
+<footer class="site-footer" id="contact">
+  <div class="footer__inner">
+    <div class="footer__brand">
+      <svg class="logo__mark" viewBox="0 0 48 44" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6">
+        <path d="M3 43V22C3 11 10 3 18 3s15 8 15 19v21"/><path d="M9 43V23c0-9 4-15 9-15s9 6 9 15v20"/><path d="M15 43V25c0-6 1.5-10 3-10s3 4 3 10v18"/><path d="M30 43V24c0-9 4-15 9-15 5 0 8 6 8 15v19"/>
+      </svg>
+      <span class="logo__text"><span class="logo__ja">青澄美術館</span><span class="logo__en">AOZUMI MUSEUM OF ART</span></span>
+    </div>
+    <p class="footer__tag">美と出会い、心が澄んでいく。</p>
+    <ul class="footer__nav">
+      <li><a href="about.html">美術館について</a></li><li><a href="index.html#exhibitions">展覧会</a></li><li><a href="collection.html">コレクション</a></li>
+      <li><a href="index.html#visit">ご利用案内</a></li><li><a href="programs.html">教育・体験プログラム</a></li>
+      <li><a href="index.html#shop">ミュージアムショップ</a></li><li><a href="index.html#contact">お問い合わせ</a></li>
+    </ul>
+    <ul class="footer__sns">
+      <li><a href="#" aria-label="X"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M18.2 2h3.4l-7.4 8.5L23 22h-6.8l-5.3-7-6.1 7H1.4l7.9-9.1L1 2h7l4.8 6.4L18.2 2Zm-1.2 18h1.9L7 3.9H5L17 20Z"/></svg></a></li>
+      <li><a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.3" cy="6.7" r="1" fill="currentColor" stroke="none"/></svg></a></li>
+      <li><a href="#" aria-label="YouTube"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2C2 8.8 2 12 2 12s0 3.2.4 4.8a2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8c.4-1.6.4-4.8.4-4.8s0-3.2-.4-4.8ZM10 15V9l5.2 3L10 15Z"/></svg></a></li>
+    </ul>
+  </div>
+  <div class="footer__bottom">
+    <small>© AOZUMI MUSEUM OF ART. All Rights Reserved.</small>
+    <a class="to-top" href="#top" aria-label="ページ上部へ戻る">︿</a>
+  </div>
+</footer>
+
+<!-- ============ Modal Window ============ -->
+<div class="modal" id="modal" hidden>
+  <div class="modal__backdrop" data-modal-close></div>
+  <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <button class="modal__close" type="button" aria-label="閉じる" data-modal-close>×</button>
+    <div class="modal__media"><img id="modalImg" src="" alt=""></div>
+    <div class="modal__body">
+      <p class="eyebrow" id="modalEyebrow"></p>
+      <h2 class="h-serif" id="modalTitle"></h2>
+      <p class="modal__meta" id="modalMeta"></p>
+      <p class="modal__desc" id="modalDesc"></p>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
